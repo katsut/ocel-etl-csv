@@ -356,9 +356,9 @@ dependencies = [
 
 [[package]]
 name = "ocel"
-version = "0.1.4"
+version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "40be5184b209556166fae52495208bdb6c52896c0009175fe6d533a7354a9d99"
+checksum = "6762517e9820189b2cfe45f597dab54eb6263e0b1175b3714b81fd6ab62b5bbe"
 dependencies = [
  "chrono",
  "quick-xml",
